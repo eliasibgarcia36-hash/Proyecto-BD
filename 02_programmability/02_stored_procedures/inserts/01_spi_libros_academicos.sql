@@ -40,7 +40,7 @@ Prueba válida, frontera e inválida:
     @salida OUTPUT, @mensaje OUTPUT; -- idRecurso duplicado (@salida = 400)
 */
 
-CREATE PROCEDURE spi_libros
+CREATE PROCEDURE spi_libros_academicos
 
     -- Recursos
     @idRecurso NVARCHAR(20),
