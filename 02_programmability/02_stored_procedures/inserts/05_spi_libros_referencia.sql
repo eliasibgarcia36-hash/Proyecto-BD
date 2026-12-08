@@ -4,7 +4,7 @@ GO
 /* Procedimiento: dbo.spi_libros_referencias
 Objetivo: Alta de libros de referencia (inserta en Recursos, RecursoAutores, Libros, LibroEditoriales y LibrosReferencias).
 
-Autor: Sebastián Reyes Salazar | Requerimientos/RN: RF-01, RN-12, RN-13
+Autor: Angel Eliasib Toledano Garcia | Requerimientos/RN: RF-01, RN-12, RN-13
 
 Parámetros, tipos y valores permitidos:
   - @idRecurso NVARCHAR(20): Identificador único del recurso (ej. 'REC-040').
