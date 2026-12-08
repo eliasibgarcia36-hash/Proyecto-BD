@@ -31,7 +31,7 @@
 ![Diagrama de Chen - Biblioteca FEI](01_modelado/diagrama-chen.png)
 
 ### Modelo Relacional (Normalizado hasta 4FN)
-![Modelo Relacional - Biblioteca FEI](01_modelado/modelo-relacional-normalizado.png)
+![Modelo Relacional Normalizado - Biblioteca FEI](01_modelado/modelo-relacional-normalizado.png)
 
 ---
 
@@ -39,22 +39,26 @@
 
 ```text
 BibliotecaFEI/
-├── sql/
-│   ├── 01_users_security.sql          # Roles (rolBiblioteca, rolConsumidorBiblioteca) y usuarios WITHOUT LOGIN
-│   ├── 02_create_tables.sql           # DDL: 25 tablas normalizadas hasta FNBC/4FN, 25 PK, 24 FK, 5 CHECK
-│   └── 03_stored_procedures.sql       # 16 procedimientos almacenados oficiales (12 spi_*, 1 spa_*, 3 sps_*)
-├── notebooks/
+├── 01_modelado/
+│   ├── diagrama-chen.png
+│   ├── diccionario-datos.xlsx
+│   ├── matriz-requerimientos.pdf
+│   ├── modelo-relacional-normalizado.png
+│   └── reglas-negocio.pdf
+├── 02_programmability/
+│   ├── 01_ddl/                        # DDL: 25 tablas normalizadas hasta FNBC/4FN, 25 PK, 24 FK, 5 CHECK
+│   ├── 02_stored_procedures/          # 16 procedimientos almacenados oficiales (12 spi_*, 1 spa_*, 3 sps_*)
+│   └── 03_seguridad/                  # Roles (rolBiblioteca, rolConsumidorBiblioteca) y usuarios WITHOUT LOGIN
+├── 03_notebooks/
 │   ├── 01_poblado_y_actualizacion_dml.ipynb  # Carga real vía SP, 6 actualizaciones GETDATE() y 8 sanciones
 │   ├── 02_reportes_dql.ipynb                 # Ejecución y contraste independiente de los 3 reportes DQL
 │   └── 03_pruebas_integridad.ipynb           # Pruebas DDL (PK, FK, CHECK, UNIQUE, NOT NULL), reglas y permisos
-├── docs/
-│   ├── diagrama-chen.png
-│   ├── modelo-relacional.png
-│   ├── Matriz_de_Requerimientos_Biblioteca_FEI.docx
-│   ├── reglas-negocio.pdf
-│   ├── diccionario-datos.xlsx
-│   ├── registro-fuentes.csv
+├── 04_entrega/
 │   └── reporte-final.pdf
+├── docs/
+│   ├── plantillas/
+│   ├── checklist-entrega.md
+│   └── registro-fuentes.csv
 └── README.md
 ```
 
@@ -64,10 +68,10 @@ BibliotecaFEI/
 
 | Concepto | Valor verificado | Evidencia |
 | :--- | :---: | :--- |
-| Tablas en esquema `dbo` (FNBC / 4FN) | **25** | `02_create_tables.sql`, `diccionario-datos.xlsx` |
-| Restricciones DDL (`PK` / `FK` / `CHECK` / `UQ`) | **25 / 24 / 5 / 0** | `03_pruebas_integridad.ipynb` (auditoría de catálogo) |
-| Procedimientos almacenados oficiales | **16** | `12 spi_*`, `spa_fecha_prestamo`, `3 sps_*` |
-| Acervo verídico (7 clasificaciones) | **29 recursos / 36 ejemplares** | `01_poblado_y_actualizacion_dml.ipynb`, `02_reportes_dql.ipynb` |
+| Tablas en esquema `dbo` (FNBC / 4FN) | **25** | `02_programmability/01_ddl/`, `01_modelado/diccionario-datos.xlsx` |
+| Restricciones DDL (`PK` / `FK` / `CHECK` / `UQ`) | **25 / 24 / 5 / 0** | `03_notebooks/03_pruebas_integridad.ipynb` (auditoría de catálogo) |
+| Procedimientos almacenados oficiales | **16** | `02_programmability/02_stored_procedures/` (`12 spi_*`, `spa_fecha_prestamo`, `3 sps_*`) |
+| Acervo verídico (7 clasificaciones) | **29 recursos / 36 ejemplares** | `03_notebooks/01_poblado_y_actualizacion_dml.ipynb`, `03_notebooks/02_reportes_dql.ipynb` |
 | Población de usuarios | **15** (10 alumnos externos + 5 maestros) | `IntegrantesEquipoEnAlumnos = 0`, `docs/registro-fuentes.csv` |
 | Préstamos en ventana oficial (`2026-11-15` a `2026-12-15`) | **16** (10 activos, 6 devueltos) | Rango real `2026-11-15` a `2026-12-08` (`FueraDeVentana = 0`) |
 | Actualizaciones de fecha/prórroga (`spa_fecha_prestamo`) | **6** | `PRE-007`, `PRE-008`, `PRE-009`, `PRE-010`, `PRE-012`, `PRE-014` |
@@ -79,17 +83,17 @@ BibliotecaFEI/
 ## Guía rápida de reproducción
 
 1. **Levantar SQL Server 2022 en Docker** y crear la base de datos `BibliotecaFEI`.
-2. **Ejecutar los scripts SQL en orden:**
-   * `02_create_tables.sql` (estructura de las 25 tablas).
-   * `03_stored_procedures.sql` (creación de los 16 procedimientos almacenados).
-   * `01_users_security.sql` (creación de `rolBiblioteca`, `rolConsumidorBiblioteca` y usuarios `usrBiblioteca`, `usrAlumno`, `usrDocente` `WITHOUT LOGIN`).
-3. **Ejecutar los notebooks en VS Code** conectados a `BibliotecaFEI` (sin separadores `GO`):
-   * `01_poblado_y_actualizacion_dml.ipynb` — poblar catálogo, usuarios, préstamos, actualizaciones y sanciones.
-   * `02_reportes_dql.ipynb` — generar los 3 reportes obligatorios y contrastar totales.
-   * `03_pruebas_integridad.ipynb` — verificar restricciones DDL, reglas de negocio y mínimo privilegio (con `ROLLBACK TRAN` automático y `@@TRANCOUNT = 0`).
+2. **Ejecutar los scripts SQL en orden** desde `02_programmability/`:
+   * `02_programmability/01_ddl/` — estructura de las 25 tablas.
+   * `02_programmability/02_stored_procedures/` — creación de los 16 procedimientos almacenados.
+   * `02_programmability/03_seguridad/` — creación de `rolBiblioteca`, `rolConsumidorBiblioteca` y usuarios `usrBiblioteca`, `usrAlumno`, `usrDocente` (`WITHOUT LOGIN`).
+3. **Ejecutar los notebooks en VS Code** conectados a `BibliotecaFEI` (sin separadores `GO`) desde `03_notebooks/`:
+   * `03_notebooks/01_poblado_y_actualizacion_dml.ipynb` — poblar catálogo, usuarios, préstamos, actualizaciones y sanciones.
+   * `03_notebooks/02_reportes_dql.ipynb` — generar los 3 reportes obligatorios y contrastar totales.
+   * `03_notebooks/03_pruebas_integridad.ipynb` — verificar restricciones DDL, reglas de negocio y mínimo privilegio (con `ROLLBACK TRAN` automático y `@@TRANCOUNT = 0`).
 
 ---
 
 ## Nota de auditoría
 
-El DDL actual (`02_create_tables.sql`) garantiza la unicidad mediante **25 llaves primarias (`PK_*`)**, pero no declara restricciones `UNIQUE` (`UQ`) explícitas sobre claves de negocio (`matricula`, `numeroDePersonal`, `isbn`, `numeroInventario`). Este hallazgo fue verificado empíricamente en `03_pruebas_integridad.ipynb` (`TotalRestriccionesUniqueUQ = 0`) y documentado de forma consistente en `diccionario-datos.xlsx`, `reglas-negocio.pdf` y `Matriz_de_Requerimientos_Biblioteca_FEI.docx`.
+El DDL actual (`02_programmability/01_ddl/`) garantiza la unicidad mediante **25 llaves primarias (`PK_*`)**, pero no declara restricciones `UNIQUE` (`UQ`) explícitas sobre claves de negocio (`matricula`, `numeroDePersonal`, `isbn`, `numeroInventario`). Este hallazgo fue verificado empíricamente en `03_notebooks/03_pruebas_integridad.ipynb` (`TotalRestriccionesUniqueUQ = 0`) y documentado de forma consistente en `01_modelado/diccionario-datos.xlsx`, `01_modelado/reglas-negocio.pdf`, `01_modelado/matriz-requerimientos.pdf` y `04_entrega/reporte-final.pdf`.
