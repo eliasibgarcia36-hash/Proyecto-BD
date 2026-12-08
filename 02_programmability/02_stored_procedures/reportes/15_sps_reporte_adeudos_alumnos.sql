@@ -4,7 +4,7 @@ GO
 /* Procedimiento: dbo.sps_reporte_adeudos_alumnos
 Objetivo: Auditoría y adeudos totales por multas en alumnos; define fecha de corte, cálculo de saldo y tratamiento de sanciones pagadas según el modelo.
 
-Autor: Abraham Hernández Quintero  | Requerimientos/RN: RF-07, RN-08, RN-09
+Autor: Sebastián Reyes Salazar  | Requerimientos/RN: RF-07, RN-08, RN-09
 
 Parámetros, tipos y valores permitidos:
   - @fechaCorte DATE: Fecha de corte para evaluar sanciones vigentes y pagadas (opcional; NULL usa la fecha actual).
