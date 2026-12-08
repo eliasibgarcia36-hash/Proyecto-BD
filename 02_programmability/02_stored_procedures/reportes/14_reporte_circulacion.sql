@@ -4,7 +4,7 @@ GO
 /* Procedimiento: dbo.sps_reporte_circulacion
 Objetivo: Análisis de circulación e inventario de ejemplares por clasificación en un periodo determinado, evitando multiplicar existencias al unir préstamos.
 
-Autor: Alexander Mendoza Martinez | Requerimientos/RN: RF-06, RN-04
+Autor: Angel Eliasib Toledano Garcia | Requerimientos/RN: RF-06, RN-04
 
 Parámetros, tipos y valores permitidos:
   - @fechaInicio DATE: Fecha inicial del periodo a consultar (opcional; NULL sin límite inferior).
