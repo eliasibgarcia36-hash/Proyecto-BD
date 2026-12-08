@@ -1,0 +1,45 @@
+﻿idRegistro,categoria,idEntidad,nombreOTitulo,origenProcedencia,observaciones
+FNT-MAE-001,Entrevista Maestro,USR-101,Christian Pérez Salazar,Entrevista directa FEI-UV (Xalapa),No. Personal 30197 | Correo institucional chperez@uv.mx
+FNT-MAE-002,Entrevista Maestro,USR-102,David Martínez Galicia,Entrevista directa FEI-UV (Xalapa),No. Personal 57706 | Correo institucional davidmartinez02@uv.mx
+FNT-MAE-003,Entrevista Maestro,USR-103,Juan Carlos Pérez Arriaga,Entrevista directa FEI-UV (Xalapa),No. Personal 27160 | Correo institucional juaperez@uv.mx
+FNT-MAE-004,Entrevista Maestro,USR-104,Urbano Francisco Ortega Rivera,Entrevista directa FEI-UV (Xalapa),No. Personal 19993 | Correo institucional uortega@uv.mx
+FNT-MAE-005,Entrevista Maestro,USR-105,José Guillermo Hernández Calderón,Entrevista directa FEI-UV (Xalapa),No. Personal 38557 | Correo institucional guillermohernandez02@uv.mx
+FNT-ALU-001,Entrevista Alumno,USR-201,Luis Josué Rivas Rivera,Entrevista directa estudiante externo al equipo (UV Xalapa),Matrícula S25014344 | Semestre 3 | Ingeniería de Software
+FNT-ALU-002,Entrevista Alumno,USR-202,Ahmed Yamil García Ibáñez,Entrevista directa estudiante externo al equipo (UV Xalapa),Matrícula S25014251 | Semestre 3 | Ingeniería de Software
+FNT-ALU-003,Entrevista Alumno,USR-203,Alfonso Toral Ríos,Entrevista directa estudiante externo al equipo (UV Xalapa),Matrícula S25024907 | Semestre 3 | Ingeniería de Software
+FNT-ALU-004,Entrevista Alumno,USR-204,Rafael Ramos Del Moral,Entrevista directa estudiante externo al equipo (UV Xalapa),Matrícula S25014306 | Semestre 3 | Ingeniería de Software
+FNT-ALU-005,Entrevista Alumno,USR-205,Adriel Jasub Ríos García,Entrevista directa estudiante externo al equipo (UV Xalapa),Matrícula S26016096 | Semestre 1 | Música
+FNT-ALU-006,Entrevista Alumno,USR-206,Edrei Asiel Toledano García,Entrevista directa estudiante externo al equipo (UV Xalapa),Matrícula S26015406 | Semestre 1 | Ingeniería en Ciencia de Datos
+FNT-ALU-007,Entrevista Alumno,USR-207,Kaled Emir Álvarez Sandria,Entrevista directa estudiante externo al equipo (UV Xalapa),Matrícula S25014283 | Semestre 3 | Ingeniería de Software
+FNT-ALU-008,Entrevista Alumno,USR-208,Angel Fabien Gonzales,Entrevista directa estudiante externo al equipo (UV Xalapa),Matrícula S25014314 | Semestre 3 | Ingeniería de Software
+FNT-ALU-009,Entrevista Alumno,USR-209,Juan Pablo Gómez González,Entrevista directa estudiante externo al equipo (UV Xalapa),Matrícula S25014278 | Semestre 3 | Ingeniería de Software
+FNT-ALU-010,Entrevista Alumno,USR-210,Michael Rosas Blanco,Entrevista directa estudiante externo al equipo (UV Xalapa),Matrícula S25014274 | Semestre 3 | Ingeniería de Software
+FNT-REC-001,Acervo - Libro Literatura,REC-001,El Silmarillion,Catálogo físico Biblioteca FEI-UV (materiales.txt),ISBN 970-37-0200-7 | Editorial Minotauro | Género: Fantasía
+FNT-REC-002,Acervo - Libro Literatura,REC-002,El mono gramático,Catálogo físico Biblioteca FEI-UV (materiales.txt),ISBN 84-8109-159-6 | Editorial Galaxia Gutenberg | Género: Ensayo poético (género completado documentalmente)
+FNT-REC-003,Acervo - Libro Literatura,REC-003,Segunda Fundación,Catálogo físico Biblioteca FEI-UV (materiales.txt),ISBN 978-970-780-755-6 | Editorial DeBolsillo | Género: Ciencia ficción (género completado documentalmente)
+FNT-REC-004,Acervo - Libro Literatura,REC-004,El infierno digital,Catálogo físico Biblioteca FEI-UV (materiales.txt),ISBN 84-339-6732-0 | Editorial Compactos Anagrama | Género: Novela policíaca (género completado documentalmente)
+FNT-REC-005,Acervo - Libro Literatura,REC-005,El polvo y el oro,Catálogo físico Biblioteca FEI-UV (materiales.txt),ISBN 968-23-1871-8 | Editorial Siglo Veintiuno Editores | Género: Novela histórica (género completado documentalmente)
+FNT-REC-006,Acervo - Video,REC-006,Venustiano Carranza,Catálogo físico Biblioteca FEI-UV (materiales.txt),Formato DVD | 43 min | Folio 26203
+FNT-REC-007,Acervo - Video,REC-007,Francisco I. Madero,Catálogo físico Biblioteca FEI-UV (materiales.txt),Formato DVD | 43 min | Folio 26207
+FNT-REC-008,Acervo - Video,REC-008,Manuel Ávila Camacho,Catálogo físico Biblioteca FEI-UV (materiales.txt),Formato DVD | 45 min | Folio 26201 (folio completado siguiendo serie)
+FNT-REC-009,Acervo - Video,REC-009,Adolfo Ruiz Cortines,Catálogo físico Biblioteca FEI-UV (materiales.txt),Formato DVD | 44 min | Folio 26199
+FNT-REC-010,Acervo - Video,REC-010,Miguel Alemán Valdés,Catálogo físico Biblioteca FEI-UV (materiales.txt),Formato DVD | 45 min | Folio 26205
+FNT-REC-011,Acervo - Tesis,REC-011,Estadística Exploratoria con Minitab,Repositorio / Biblioteca FEI-UV (materiales.txt),Institución Universidad Veracruzana | Director: M.C.T. Julián Felipe Díaz Camacho | Folio T-8857
+FNT-REC-012,Acervo - Tesis,REC-012,Análisis del comportamiento de la temperatura y humedad relativa en horas pico del metro de la Ciudad de México,Repositorio / Biblioteca FEI-UV (materiales.txt),"Institución Universidad Veracruzana | Director: Dra. Julia Aurora Montano Rivas, Mtro. Irving Méndez Pérez | Folio T-5493"
+FNT-REC-013,Acervo - Tesis,REC-013,Evaluación del efecto hipoglucemiante del nopal (Opuntia sp.) en pacientes diabéticos tipo II,Repositorio / Biblioteca FEI-UV (materiales.txt),Institución Universidad Veracruzana | Director: L.E. Miguel Alonso López | Folio T-1998
+FNT-REC-014,Acervo - Tesis,REC-014,Algunos diseños experimentales y el análisis de varianza multivariado,Repositorio / Biblioteca FEI-UV (materiales.txt),Institución Universidad Veracruzana | Director: M. en C. Ibrahima Gobhi Sow | Folio T-351
+FNT-REC-015,Acervo - Tesis,REC-015,"Uso de Minitab, Statistica y Excel para contrastar hipótesis estadísticas paramétricas",Repositorio / Biblioteca FEI-UV (materiales.txt),Institución Universidad Veracruzana | Director: L.E. Miguel Alonso López | Folio T-2750
+FNT-REC-016,Acervo - Libro Académico,REC-016,Fundamentos de bases de datos,Bibliografía básica FEI-UV (completado para cobertura de 7 categorías),ISBN 978-84-481-9033-0 | Editorial McGraw-Hill | Área: Bases de Datos
+FNT-REC-017,Acervo - Libro Académico,REC-017,Ingeniería del software: un enfoque práctico,Bibliografía básica FEI-UV (completado para cobertura de 7 categorías),ISBN 978-607-15-0314-5 | Editorial McGraw-Hill | Área: Ingeniería de Software
+FNT-REC-018,Acervo - Libro Académico,REC-018,Ingeniería de software,Bibliografía básica FEI-UV (completado para cobertura de 7 categorías),ISBN 978-607-32-0603-7 | Editorial Pearson Educación | Área: Ingeniería de Software
+FNT-REC-019,Acervo - Libro Académico,REC-019,Probabilidad y estadística para ingeniería y ciencias,Bibliografía básica FEI-UV (completado para cobertura de 7 categorías),ISBN 978-607-32-1417-9 | Editorial Pearson Educación | Área: Estadística
+FNT-REC-020,Acervo - Libro Académico,REC-020,"Sistemas de bases de datos: diseño, implementación y administración",Bibliografía básica FEI-UV (completado para cobertura de 7 categorías),ISBN 978-607-519-838-5 | Editorial Cengage Learning | Área: Bases de Datos
+FNT-REC-021,Acervo - Libro Referencia,REC-021,Diccionario de la lengua española,Obras de referencia estándar (completado para cobertura de 7 categorías),ISBN 978-84-670-4189-7 | Editorial Espasa | Solo en sala
+FNT-REC-022,Acervo - Libro Referencia,REC-022,Manual de publicaciones de la American Psychological Association,Obras de referencia estándar (completado para cobertura de 7 categorías),ISBN 978-607-448-856-2 | Editorial Manual Moderno | Referencia rápida
+FNT-REC-023,Acervo - Libro Referencia,REC-023,Diccionario de estadística,Obras de referencia estándar (completado para cobertura de 7 categorías),ISBN 978-0-521-68990-8 | Editorial Cambridge University Press | Solo en sala
+FNT-REC-024,Acervo - Material Complementario,REC-024,Manual de prácticas de laboratorio de SQL Server,Material didáctico FEI-UV (completado para cobertura de 7 categorías),Tipo: Guía de laboratorio
+FNT-REC-025,Acervo - Material Complementario,REC-025,Cuaderno de ejercicios de modelado entidad-relación y normalización,Material didáctico FEI-UV (completado para cobertura de 7 categorías),Tipo: Cuaderno de prácticas
+FNT-REC-026,Acervo - Material Complementario,REC-026,Kit de tarjetas de referencia rápida de sintaxis T-SQL y UML,Material didáctico FEI-UV (completado para cobertura de 7 categorías),Tipo: Tarjetas de estudio
+FNT-REC-027,Acervo - Recurso Electrónico,REC-027,Documentación técnica de Microsoft SQL Server 2022,Documentación y e-books técnicos (completado para cobertura de 7 categorías),Tipo: Manual técnico | Formato: PDF
+FNT-REC-028,Acervo - Recurso Electrónico,REC-028,Guía interactiva de análisis exploratorio de datos en R,Documentación y e-books técnicos (completado para cobertura de 7 categorías),Tipo: E-book | Formato: EPUB
+FNT-REC-029,Acervo - Recurso Electrónico,REC-029,Compendio digital de patrones de diseño orientado a objetos,Documentación y e-books técnicos (completado para cobertura de 7 categorías),Tipo: E-book | Formato: PDF
