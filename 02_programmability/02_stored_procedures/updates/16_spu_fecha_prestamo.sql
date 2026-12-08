@@ -4,7 +4,7 @@ GO
 /* Procedimiento: dbo.spa_fecha_prestamo
 Objetivo: Actualizar fecha de préstamo y recalcular plazos/estatus conforme a reglas (7 días base, 14 días con prórroga).
 
-Autor: Sebastián Reyes Salazar | Requerimientos/RN: RF-03, RN-04, RN-05
+Autor: Abraham Hernández Quintero | Requerimientos/RN: RF-03, RN-04, RN-05
 
 Parámetros, tipos y valores permitidos:
   - @idPrestamo NVARCHAR(20): Identificador del préstamo a actualizar (debe existir en Prestamos).
