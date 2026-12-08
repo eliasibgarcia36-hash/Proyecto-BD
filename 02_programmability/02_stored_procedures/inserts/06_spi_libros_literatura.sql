@@ -90,7 +90,7 @@ BEGIN
     INSERT INTO RecursoAutores (autor, idRecurso_FK) VALUES (@autor, @idRecurso);
     INSERT INTO Libros VALUES (@idLibro, @isbn, @idRecurso);
     INSERT INTO LibroEditoriales (editorial, idLibro_FK) VALUES (@editorial, @idLibro);
-    INSERT INTO LibrosLiteraturas VALUES (@idLibroLiteratua, @idLibro);
+    INSERT INTO LibrosLiteraturas VALUES (@idLibroLiteratura, @idLibro);
     INSERT INTO LibroLiteraturaGeneros (genero, idLibroLiteratura_FK) VALUES (@genero, @idLibroLiteratura);
 
     SET @salida = 200;
