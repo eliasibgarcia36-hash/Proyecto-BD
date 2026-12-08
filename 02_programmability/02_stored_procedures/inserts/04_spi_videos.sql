@@ -4,7 +4,7 @@ GO
 /* Procedimiento: dbo.spi_videos
 Objetivo: Alta de videos (inserta en Recursos, RecursoAutores, Videos y VideoFormatos).
 
-Autor: Abraham Hernández Quintero | Requerimientos/RN: RF-01, RN-12, RN-13
+Autor: Angel Eliasib Toledano Garcia | Requerimientos/RN: RF-01, RN-12, RN-13
 
 Parámetros, tipos y valores permitidos:
   - @idRecurso NVARCHAR(20): Identificador único del recurso (ej. 'REC-030').
