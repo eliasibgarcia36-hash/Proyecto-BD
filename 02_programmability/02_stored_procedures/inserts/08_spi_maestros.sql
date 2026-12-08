@@ -4,7 +4,7 @@ GO
 /* Procedimiento: dbo.spi_maestros
 Objetivo: Alta de maestros (inserta en Usuarios, UsuarioCorreos, UsuarioTelefonos y Maestros).
 
-Autor: Abraham Hernández Quintero  | Requerimientos/RN: RF-02, RN-01
+Autor: Alexander Mendoza Martinez  | Requerimientos/RN: RF-02, RN-01
 
 Parámetros, tipos y valores permitidos:
   - @idUsuario NVARCHAR(20): Identificador único del usuario (ej. 'USR-100').
