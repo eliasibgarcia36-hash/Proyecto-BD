@@ -3,5 +3,5 @@
 CREATE DATABASE BibliotecaFEI;
 GO
 
-USE DATABASE BibliotecaFEI;
+USE BibliotecaFEI;
 GO
