@@ -4,7 +4,7 @@ GO
 /* Procedimiento: dbo.sps_reporte_prestamos_usuario
 Objetivo: Préstamos por usuario; permite filtrar por usuario específico y decidir si se incluyen o excluyen usuarios sin préstamos.
 
-Autor: Diegto Tristan Altamira Hernandez | Requerimientos/RN: RF-05, RN-04
+Autor: Diego Tristan Altamira Hernandez | Requerimientos/RN: RF-05, RN-04
 
 Parámetros, tipos y valores permitidos:
   - @idUsuario NVARCHAR(20): ID del usuario a consultar (opcional; NULL muestra todos los usuarios).
