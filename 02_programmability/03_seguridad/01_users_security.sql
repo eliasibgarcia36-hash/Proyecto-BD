@@ -4,7 +4,7 @@ GO
 /* Script: 01_users_security.sql
 Objetivo: Implementar el modelo de seguridad de BibliotecaFEI aplicando el principio de mínimo privilegio, sin db_owner ni contraseñas en el repositorio.
 
-Autor: Ángel Eliasib Toledano García | Requerimientos/RN: Seguridad, Control de Acceso
+Autor: Abraham Hernández Quintero | Requerimientos/RN: Seguridad, Control de Acceso
 
 1. Identidades (Usuarios de BD, creados WITHOUT LOGIN):
    - usrAlumno     : Usuario de base de datos para estudiantes.
