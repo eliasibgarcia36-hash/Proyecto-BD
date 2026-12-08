@@ -8,11 +8,11 @@
 
 | Integrante | Rol / Responsabilidad principal |
 | :--- | :--- |
-| **Alexander Mendoza Martínez** | Gestión de usuarios, entrevistas externas (`RF-02`, `RT-02`) y registro de fuentes |
-| **Abraham Hernández Quintero** | Catálogo de recursos en 4FN (`RF-01`) y reporte de circulación (`RF-07`) |
-| **Diego Tristán Altamira Hernández** | Lógica de préstamos (`RF-03`) y reporte de historial por usuario (`RF-06`) |
-| **Ángel Eliasib Toledano García** | Modelado/DDL (`RT-05`), seguridad por roles (`RT-03`) y actualizaciones `GETDATE()` (`RF-04`, `RT-01`) |
-| **Sebastián Reyes Salazar** | Control de devoluciones, sanciones (`RF-05`) y reporte de adeudos en estudiantes (`RF-08`) |
+| **Alexander Mendoza Martínez** | Gestión de usuarios, entrevistas externas y registro de fuentes (`RF-02`, `RT-02`) |
+| **Ángel Eliasib Toledano García** | Modelado de acervo en 4FN y reporte de circulación (`RF-01`, `RF-07`) |
+| **Diego Tristán Altamira Hernández** | Lógica de préstamos y reporte de historial por usuario (`RF-03`, `RF-06`) |
+| **Abraham Hernández Quintero** | Arquitectura DDL, seguridad por roles y actualizaciones `GETDATE()` (`RF-04`, `RT-01`, `RT-03`, `RT-05`) |
+| **Sebastián Reyes Salazar** | Control de devoluciones, sanciones y reporte de adeudos (`RF-05`, `RF-08`) |
 
 ---
 
