@@ -4,7 +4,7 @@ GO
 /* Procedimiento: dbo.spi_prestamos
 Objetivo: Alta de préstamos (inserta en Prestamos y en DetallePrestamos).
 
-Autor: Alexander Mendoza Martínez  | Requerimientos/RN: RF-03, RN-04, RN-05
+Autor: Diego Tristan Altamira Hernandez  | Requerimientos/RN: RF-03, RN-04, RN-05
 
 Parámetros, tipos y valores permitidos:
   - @idPrestamo NVARCHAR(20): Identificador único del préstamo (ej. 'PRE-001').
