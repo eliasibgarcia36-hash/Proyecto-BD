@@ -4,7 +4,7 @@ GO
 /* Procedimiento: dbo.spi_materiales_complementarios
 Objetivo: Alta de materiales complementarios (inserta en Recursos, RecursoAutores y MaterialesComplementarios).
 
-Autor: Diego Tristan Altamira Hernandez | Requerimientos/RN: RF-01, RN-12, RN-13
+Autor: Angel Eliasib Toledano Garcia | Requerimientos/RN: RF-01, RN-12, RN-13
 
 Parámetros, tipos y valores permitidos:
   - @idRecurso NVARCHAR(20): Identificador único del recurso (ej. 'REC-020').
