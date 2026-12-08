@@ -4,7 +4,7 @@ GO
 /* Procedimiento: dbo.spi_alumnos
 Objetivo: Alta de alumnos (inserta en Usuarios, UsuarioCorreos, UsuarioTelefonos y Alumnos).
 
-Autor: Diego Tristan Altamira Hernandez| Requerimientos/RN: RF-02, RN-01
+Autor: Alexander Mendoza Martinez | Requerimientos/RN: RF-02, RN-01
 
 Parámetros, tipos y valores permitidos:
   - @idUsuario NVARCHAR(20): Identificador único del usuario (ej. 'USR-200').
