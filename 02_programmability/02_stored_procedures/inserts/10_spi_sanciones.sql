@@ -4,7 +4,7 @@ GO
 /* Procedimiento: dbo.spi_sanciones
 Objetivo: Alta de sanciones asociadas a un detalle de préstamo.
 
-Autor: Ángel Eliasib Toledano García | Requerimientos/RN: RF-04, RN-08, RN-09
+Autor: Sebastián Reyes Salazar | Requerimientos/RN: RF-04, RN-08, RN-09
 
 Parámetros, tipos y valores permitidos:
   - @idSancion NVARCHAR(20): Identificador único de la sanción (ej. 'SAN-001').
