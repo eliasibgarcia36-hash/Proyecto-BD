@@ -28,10 +28,10 @@
 ## Modelado de Datos
 
 ### Diagrama Entidad-Relación (Chen con agregaciones)
-![Diagrama de Chen - Biblioteca FEI](docs/diagrama-chen.png)
+![Diagrama de Chen - Biblioteca FEI](01_modelado/diagrama-chen.png)
 
 ### Modelo Relacional (Normalizado hasta 4FN)
-![Modelo Relacional - Biblioteca FEI](docs/modelo-relacional.png)
+![Modelo Relacional - Biblioteca FEI](01_modelado/modelo-relacional-normalizado.png)
 
 ---
 
